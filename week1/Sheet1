@@ -1,0 +1,16 @@
+box 1 = 16*32
+int box1 = 16*32
+box1 = 16*32
+box2 = 12*4
+box3 = 18*3.2
+box1 = 16*3
+box1
+box2
+box3
+clear
+box1 = 16 * 3 *16
+box2 = 12 * 4 * 12
+box3 = 18 * 32 *18
+box1
+box2
+box3
